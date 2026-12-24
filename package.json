@@ -1,0 +1,53 @@
+{
+  "name": "ai-image-metadata",
+  "version": "1.0.0",
+  "description": "Read the prompts, settings and workflows that AUTOMATIC1111, Forge, ComfyUI and NovelAI save in PNG, JPEG and WebP files, detect IPTC AI labels and C2PA data, and strip metadata losslessly. Zero dependencies.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "sideEffects": false,
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/index.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "stable-diffusion",
+    "automatic1111",
+    "forge",
+    "comfyui",
+    "novelai",
+    "prompt",
+    "png-info",
+    "image-metadata",
+    "metadata-remover",
+    "exif",
+    "xmp",
+    "iptc",
+    "c2pa",
+    "content-credentials"
+  ],
+  "homepage": "https://savemingo.com/ai-metadata-remover",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Proton031/ai-image-metadata.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Proton031/ai-image-metadata/issues"
+  },
+  "author": "SaveMingo (https://savemingo.com)",
+  "license": "MIT"
+}
